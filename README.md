@@ -6,7 +6,7 @@
 ### 🌱 About Me
 - 🌱 I’m currently learning **React**, and **Next.js**  
 - 💻 I’m currently developing an Intelligent Nutrition App 🍎🤖 
-- 📄 [Know about my experiences](https://drive.google.com/file/d/1xafYz4bpPNzF52yHkonMy592a4fr9BeE/view?usp=sharing)  
+- 📄 [Know about my experiences](https://drive.google.com/file/d/1Riy2JPoJ22nwfHHhiJl_7A3FwozjYhlb/view?usp=sharing)  
 - 📫 How to reach me: [**fscasas05@gmail.com**](mailto:fscasas05@gmail.com)  
 
 ---
