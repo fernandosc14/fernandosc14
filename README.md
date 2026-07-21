@@ -5,7 +5,7 @@
 
 ### 🌱 About Me
 - 🌱 I’m currently learning **React**, and **Next.js**  
-- 💻 Developing a full-stack B2B commerce and quote management platform using Next.js and NestJS
+- 💻 Developing a full-stack B2B commerce platform using Next.js and NestJS
 - 📄 [Know about my experiences](https://drive.google.com/file/d/1Riy2JPoJ22nwfHHhiJl_7A3FwozjYhlb/view?usp=sharing)  
 - 📫 How to reach me: [**fscasas05@gmail.com**](mailto:fscasas05@gmail.com)  
 
