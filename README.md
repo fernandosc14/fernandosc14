@@ -1,23 +1,20 @@
-<h1 align="center">Fernando Casas</h1>
-<p align="center">Software Developer &nbsp;·&nbsp; Portugal</p>
+# Fernando Casas
 
-I'm building a B2B e-commerce platform from scratch as the sole developer at **N'Koisas**. I work mostly with TypeScript, NestJS and PostgreSQL to bring supplier catalogs, pricing and inventory into one place.
+**Software Developer · Portugal** &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/fernando-casas-ab7930242/) · [Email](mailto:fscasas05@gmail.com)
 
-On the side, I'm building **Aevloom**, a booking and client management app for independent professionals and small businesses in Portugal.
+I work across the stack, from supplier APIs to checkout screens. At **N'Koisas**, I'm building a B2B e-commerce platform. Outside work, I'm developing **Aevloom** to help small businesses manage bookings.
 
-## Selected projects
+### Selected projects
 
-| Project | What it does |
-| --- | --- |
-| [Boykot Beats](https://boykotbeats.com) | Lets a music producer sell beats online and automatically deliver licenses and audio files. |
-| [Audio Mix Analyzer](https://github.com/fernandosc14/audio-analyzer) | Checks mixes for clipping, loudness and stereo balance, then suggests fixes using rules or AI. |
-| [Football Prediction](https://github.com/fernandosc14/football-prediction) | Uses historical match data to estimate the probability of a win, draw or loss. |
-| [Nuti](https://github.com/fernandosc14/nuti) | Tracks meals and nutrition with barcode scanning and an AI chat assistant. |
+<p>
+<a href="https://boykotbeats.com"><img src="assets/p0.svg" width="410" alt="Boykot Beats — Sell beats, issue licenses and deliver audio files. Next.js · PostgreSQL · Stripe"></a>
+<a href="https://github.com/fernandosc14/audio-analyzer"><img src="assets/p1.svg" width="410" alt="Audio Mix Analyzer — Check levels and clipping, then get AI mix tips. Python · FastAPI · Docker"></a>
+<a href="https://github.com/fernandosc14/football-prediction"><img src="assets/p2.svg" width="410" alt="Football Prediction — Estimate match outcomes from historical data. Python · scikit-learn · pandas"></a>
+<a href="https://github.com/fernandosc14/nuti"><img src="assets/p3.svg" width="410" alt="Nuti — Scan barcodes, log meals and track nutrition. React Native · Expo · Firebase"></a>
+</p>
 
-## Tools I use
+### Core stack
 
 <p><img src="assets/stack.svg" width="360" alt="TypeScript, Python, React, Next.js, NestJS, PostgreSQL, Prisma and Docker"></p>
 
-I use AI agents and MCP to help plan features and review code. I also build AI features into applications, from translating product descriptions to suggesting improvements to audio mixes.
-
-[LinkedIn](https://www.linkedin.com/in/fernando-casas-ab7930242/) · [Email](mailto:fscasas05@gmail.com)
+I use AI for product translation at work and for mix feedback in Audio Mix Analyzer.

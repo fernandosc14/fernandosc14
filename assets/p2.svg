@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="130" viewBox="0 0 410 130" font-family="Arial, Helvetica, sans-serif"><rect x="1" y="1" width="408" height="128" rx="13" fill="#141b25" stroke="#313b49"/>
+<g fill="none" stroke="#91bcff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" transform="translate(33 34)"><rect x="-12" y="-8" width="24" height="16" rx="2"/><circle r="4"/><path d="M0 -8V8M-12 -4h3v8h-3M12 -4H9v8h3"/></g>
+<text x="58" y="40" font-weight="bold" font-size="19" fill="#f3f6fb">Football Prediction</text>
+<path d="M374 40l12-12m-11 0h11v11" stroke="#91a2ba" fill="none" stroke-width="1.5"/>
+<text x="21" y="73" font-size="15" fill="#d2dae4">Estimate match outcomes from historical data.</text>
+<text x="21" y="105" font-family="monospace" font-size="13" fill="#91bcff">Python · scikit-learn · pandas</text></svg>

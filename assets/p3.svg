@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="130" viewBox="0 0 410 130" font-family="Arial, Helvetica, sans-serif"><rect x="1" y="1" width="408" height="128" rx="13" fill="#141b25" stroke="#313b49"/>
+<g fill="none" stroke="#ebc486" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" transform="translate(33 34)"><path d="M0 10C-13 9-12-9 0-5C12-9 13 9 0 10ZM0-5q0-6 6-6q-1 5-6 6Z"/></g>
+<text x="58" y="40" font-weight="bold" font-size="19" fill="#f3f6fb">Nuti</text>
+<path d="M374 40l12-12m-11 0h11v11" stroke="#91a2ba" fill="none" stroke-width="1.5"/>
+<text x="21" y="73" font-size="15" fill="#d2dae4">Scan barcodes, log meals and track nutrition.</text>
+<text x="21" y="105" font-family="monospace" font-size="13" fill="#ebc486">React Native · Expo · Firebase</text></svg>
