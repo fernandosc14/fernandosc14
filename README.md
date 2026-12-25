@@ -1,45 +1,23 @@
-<h1 align="center">Hello World 👋, I'm Fernando Casas</h1>
-<h3 align="center">🚀 A passionate and growing developer from Portugal</h3>
+<h1 align="center">Fernando Casas</h1>
+<p align="center">Software Developer &nbsp;·&nbsp; Portugal</p>
 
----
+I'm building a B2B e-commerce platform from scratch as the sole developer at **N'Koisas**. I work mostly with TypeScript, NestJS and PostgreSQL to bring supplier catalogs, pricing and inventory into one place.
 
-### 🌱 About Me
-- 🌱 I’m currently learning **React**, and **Next.js**  
-- 💻 Developing a full-stack B2B commerce platform using Next.js and NestJS
-- 📄 [Know about my experiences](https://drive.google.com/file/d/1Riy2JPoJ22nwfHHhiJl_7A3FwozjYhlb/view?usp=sharing)  
-- 📫 How to reach me: [**fscasas05@gmail.com**](mailto:fscasas05@gmail.com)  
+On the side, I'm building **Aevloom**, a booking and client management app for independent professionals and small businesses in Portugal.
 
----
+## Selected projects
 
-### 🌐 Connect with Me
-<p align="left">
-<a href="https://linkedin.com/in/fernando-casas-ab7930242" target="blank">
-  <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-</a>
-<a href="https://instagram.com/fernando__casas_" target="blank">
-  <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" />
-</a>
-</p>
+| Project | What it does |
+| --- | --- |
+| [Boykot Beats](https://boykotbeats.com) | Lets a music producer sell beats online and automatically deliver licenses and audio files. |
+| [Audio Mix Analyzer](https://github.com/fernandosc14/audio-analyzer) | Checks mixes for clipping, loudness and stereo balance, then suggests fixes using rules or AI. |
+| [Football Prediction](https://github.com/fernandosc14/football-prediction) | Uses historical match data to estimate the probability of a win, draw or loss. |
+| [Nuti](https://github.com/fernandosc14/nuti) | Tracks meals and nutrition with barcode scanning and an AI chat assistant. |
 
----
+## Tools I use
 
-### 🛠 Languages and Tools
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=TypeScript&logoColor=FFF)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-grey?style=for-the-badge&logo=tailwind-css&logoColor=38B2AC)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<p><img src="assets/stack.svg" width="360" alt="TypeScript, Python, React, Next.js, NestJS, PostgreSQL, Prisma and Docker"></p>
 
----
+I use AI agents and MCP to help plan features and review code. I also build AI features into applications, from translating product descriptions to suggesting improvements to audio mixes.
 
-### 📊 Stats
-<p align="left">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=fernandosc14&theme=react&show_icons=true&hide_border=true&count_private=true&cache_seconds=86400" />
-  <img height="150em" src="https://github-readme-streak-stats.herokuapp.com/?user=fernandosc14&theme=react&hide_border=true" />
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fernandosc14&theme=react&show_icons=true&hide_border=true&layout=compact&cache_seconds=86400" />
-</p>
+[LinkedIn](https://www.linkedin.com/in/fernando-casas-ab7930242/) · [Email](mailto:fscasas05@gmail.com)
