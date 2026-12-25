@@ -2,7 +2,11 @@
 
 **Software Developer · Portugal** &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/fernando-casas-ab7930242/) · [Email](mailto:fscasas05@gmail.com)
 
-I work across the stack, from supplier APIs to checkout screens. At **N'Koisas**, I'm building a B2B e-commerce platform. Outside work, I'm developing **Aevloom** to help small businesses manage bookings.
+I build full-stack web apps with TypeScript and Python. I use AI to automate tasks like translating product descriptions.
+
+💼 **N'Koisas** — I'm building a B2B store that brings supplier catalogs, pricing and inventory together.
+
+🗓️ **Aevloom** — I'm working on a side project to help small businesses in Portugal manage bookings and client records.
 
 ### Selected projects
 
@@ -16,5 +20,3 @@ I work across the stack, from supplier APIs to checkout screens. At **N'Koisas**
 ### Core stack
 
 <p><img src="assets/stack.svg" width="360" alt="TypeScript, Python, React, Next.js, NestJS, PostgreSQL, Prisma and Docker"></p>
-
-I use AI for product translation at work and for mix feedback in Audio Mix Analyzer.
