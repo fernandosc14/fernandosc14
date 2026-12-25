@@ -1,12 +1,14 @@
-# Fernando Casas
+![Fernando Casas — Full-Stack Developer based in Portugal](assets/terminal.svg)
 
-**Software Developer · Portugal** &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/fernando-casas-ab7930242/) · [Email](mailto:fscasas05@gmail.com)
+<p><a href="https://www.linkedin.com/in/fernando-casas-ab7930242/"><img src="assets/linkedin.svg" alt="LinkedIn"></a> &nbsp;<a href="mailto:fscasas05@gmail.com"><img src="assets/email.svg" alt="Email"></a></p>
 
-I build full-stack web apps with TypeScript and Python. I use AI to automate tasks like translating product descriptions.
+### Currently building
 
-💼 **N'Koisas** — I'm building a B2B store that brings supplier catalogs, pricing and inventory together.
+💼 **N'Koisas** · B2B e-commerce  
+As the sole developer, I'm building a platform that brings supplier catalogs, pricing and inventory into one place.
 
-🗓️ **Aevloom** — I'm working on a side project to help small businesses in Portugal manage bookings and client records.
+📅 **Aevloom** · Personal project  
+I'm building a booking app to help small businesses in Portugal manage appointments and client records.
 
 ### Selected projects
 

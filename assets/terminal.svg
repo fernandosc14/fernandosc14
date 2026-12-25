@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="152" viewBox="0 0 840 152">
+<title>Fernando Casas — Full-stack developer based in Portugal</title>
+<style>@keyframes show{0%,24.99%{opacity:1}25%,100%{opacity:0}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:no-preference){
+.cursor{animation:blink 1s step-end infinite}
+@keyframes type0{0%{transform:translateX(0);animation-timing-function:steps(20)}8%,20%{transform:translateX(280px);animation-timing-function:steps(20)}24%,100%{transform:translateX(0)}}
+#l0{animation:show 16s linear 0s infinite}
+#t0{animation:type0 16s linear 0s infinite}
+@keyframes type1{0%{transform:translateX(0);animation-timing-function:steps(25)}8%,20%{transform:translateX(350px);animation-timing-function:steps(25)}24%,100%{transform:translateX(0)}}
+#l1{animation:show 16s linear 4s infinite}
+#t1{animation:type1 16s linear 4s infinite}
+@keyframes type2{0%{transform:translateX(0);animation-timing-function:steps(27)}8%,20%{transform:translateX(378px);animation-timing-function:steps(27)}24%,100%{transform:translateX(0)}}
+#l2{animation:show 16s linear 8s infinite}
+#t2{animation:type2 16s linear 8s infinite}
+@keyframes type3{0%{transform:translateX(0);animation-timing-function:steps(25)}8%,20%{transform:translateX(350px);animation-timing-function:steps(25)}24%,100%{transform:translateX(0)}}
+#l3{animation:show 16s linear 12s infinite}
+#t3{animation:type3 16s linear 12s infinite}
+}</style>
+<rect x=".5" y=".5" width="839" height="151" rx="14" fill="#101620" stroke="#313b49"/>
+<g fill="#627183"><circle cx="26" cy="21" r="4"/><circle cx="41" cy="21" r="4"/><circle cx="56" cy="21" r="4"/></g>
+<text x="814" y="26" text-anchor="end" fill="#90a1b7" font-family="monospace" font-size="17">~/fernandosc14   ·   Portugal</text>
+<text x="26" y="83" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="42" letter-spacing="-1.6" fill="#f3f6fb">Fernando Casas</text>
+<path d="M29 106l8 8-8 8" stroke="#66dfcb" stroke-width="3" fill="none" stroke-linecap="round"/>
+<g id="l0" opacity="1"><text x="52" y="122" font-family="monospace" font-size="23" textLength="280" lengthAdjust="spacingAndGlyphs" fill="#c6d6ee">Full-Stack Developer</text>
+<g id="t0" style="transform:translateX(280px)"><rect x="52" y="97" width="510" height="37" fill="#101620"/><rect class="cursor" x="53" y="103" width="3" height="23" fill="#66dfcb"/></g></g>
+<g id="l1" opacity="0"><text x="52" y="122" font-family="monospace" font-size="23" textLength="350" lengthAdjust="spacingAndGlyphs" fill="#c6d6ee">Backend &amp; API Development</text>
+<g id="t1" style="transform:translateX(350px)"><rect x="52" y="97" width="510" height="37" fill="#101620"/><rect class="cursor" x="53" y="103" width="3" height="23" fill="#66dfcb"/></g></g>
+<g id="l2" opacity="0"><text x="52" y="122" font-family="monospace" font-size="23" textLength="378" lengthAdjust="spacingAndGlyphs" fill="#c6d6ee">AI Integration &amp; Automation</text>
+<g id="t2" style="transform:translateX(378px)"><rect x="52" y="97" width="510" height="37" fill="#101620"/><rect class="cursor" x="53" y="103" width="3" height="23" fill="#66dfcb"/></g></g>
+<g id="l3" opacity="0"><text x="52" y="122" font-family="monospace" font-size="23" textLength="350" lengthAdjust="spacingAndGlyphs" fill="#c6d6ee">Building Digital Products</text>
+<g id="t3" style="transform:translateX(350px)"><rect x="52" y="97" width="510" height="37" fill="#101620"/><rect class="cursor" x="53" y="103" width="3" height="23" fill="#66dfcb"/></g></g>
+</svg>
